@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T18:50:19.621468+00:00",
+  "generated_at": "2026-12-09T21:25:19.762331+00:00",
   "frozen_live_threshold": 0.01,
-  "observations": 13592,
-  "markets": 1237,
+  "observations": 13593,
+  "markets": 1238,
   "qualifying": 0,
-  "rejected": 13592,
+  "rejected": 13593,
   "edge": {
     "mean": -0.010659,
     "median": -0.01,
@@ -25,7 +25,7 @@
       "best_edge": -0.01
     },
     "last_5m": {
-      "observations": 4454,
+      "observations": 4455,
       "qualifying": 0,
       "mean_edge": -0.011143,
       "best_edge": -0.01
