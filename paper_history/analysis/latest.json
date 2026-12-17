@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T17:25:53.212016+00:00",
+  "generated_at": "2026-12-17T13:31:36.531023+00:00",
   "frozen_live_threshold": 0.01,
-  "observations": 13599,
-  "markets": 1244,
+  "observations": 13601,
+  "markets": 1246,
   "qualifying": 0,
-  "rejected": 13599,
+  "rejected": 13601,
   "edge": {
-    "mean": -0.010659,
+    "mean": -0.010658,
     "median": -0.01,
     "best": -0.01,
     "worst": -0.13
@@ -19,9 +19,9 @@
       "best_edge": -0.01
     },
     "middle_5m": {
-      "observations": 5975,
+      "observations": 5977,
       "qualifying": 0,
-      "mean_edge": -0.010469,
+      "mean_edge": -0.010468,
       "best_edge": -0.01
     },
     "last_5m": {
